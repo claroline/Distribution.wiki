@@ -1,0 +1,19 @@
+Voici la liste des éléments à prendre en compte pour la stabilisation de la plateforme
+
+# Code
+
+1. Nettoyer les dépendances front-end
+2. Normaliser l'API
+3. Refactoriser la gestion des traductions
+4. Nettoyer les dépendances back-end
+5. Stockage des logs : Permettre de stocker les logo dans une bd (NoSQL) spécifique à la place de la table de log (option)
+6. à compléter 
+
+# Fonctionnel
+
+1. Supprimer la ressource de type activité
+2. Refonte de l'administration
+3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
+4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
+5. à compléter 
+
