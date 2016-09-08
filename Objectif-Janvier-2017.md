@@ -8,6 +8,8 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
   - Éliminer les dépendances superflues
   - Diminuer le poids des pages (chargement dynamique des assets, réduction de la taille des bundles générés par webpack, stratégie efficace pour le cache, etc.)
 2. Normaliser l'API
+  - Standardiser les patterns d'url et les formats de réponse (https://github.com/claroline/Distribution/issues/824)
+  - Envisager une solution unique pour documenter et tester les APIs (même ticket)
 3. Refactoriser la gestion des traductions
 4. Nettoyer les dépendances back-end
 5. Stockage des logs : Permettre de stocker les logo dans une bd (NoSQL) spécifique à la place de la table de log (option)
