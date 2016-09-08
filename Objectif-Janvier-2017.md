@@ -6,7 +6,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
   - Achever la transition vers webpack
   - Passer à npm (https://github.com/claroline/Distribution/issues/1009)
   - Éliminer les dépendances superflues
-  - Optimiser le poids des pages (chargement dynamique des assets, réduction de la taille des bundles générés par webpack, stratégie efficace pour le cache, etc.)
+  - Diminuer le poids des pages (chargement dynamique des assets, réduction de la taille des bundles générés par webpack, stratégie efficace pour le cache, etc.)
 2. Normaliser l'API
 3. Refactoriser la gestion des traductions
 4. Nettoyer les dépendances back-end
