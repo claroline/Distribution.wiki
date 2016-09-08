@@ -13,7 +13,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 3. Refactoriser la gestion des traductions
 4. Nettoyer les dépendances back-end
 5. Stockage des logs : Permettre de stocker les logo dans une bd (NoSQL) spécifique à la place de la table de log (option)
-6. à compléter 
+6. Généraliser l'usage de UUIDs dans la plateforme (https://github.com/claroline/Distribution/issues/343)
 
 # Fonctionnel
 
