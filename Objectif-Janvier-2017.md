@@ -29,4 +29,5 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 10. Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
 11. Gestion des widgets : peu intuitif.
 12. Widget résultat et badges : pourquoi pas dans le bureau ?
+13. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
 
