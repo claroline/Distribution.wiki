@@ -25,4 +25,5 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
 7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
 8. Gestion des utilisateurs Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
+9. Administration/Paramètres/Général bouton radio url portfolio.
 
