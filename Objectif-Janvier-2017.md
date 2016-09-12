@@ -22,4 +22,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
 4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
 5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
+6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
+7. Gestion des utilisateurs quidd du menu déroulant avec la liste à cocher des rôles ?
 
