@@ -24,4 +24,5 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
 6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
 7. Gestion des utilisateurs quidd du menu déroulant avec la liste à cocher des rôles ?
+8. Gestion des utilisateurs Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
 
