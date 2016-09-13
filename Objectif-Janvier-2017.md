@@ -33,4 +33,5 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 14. Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
 15. Fusionner collecticiel et évaluation (+ ! dossier cacher)
 16. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
+17. Quid du cours ?
 
