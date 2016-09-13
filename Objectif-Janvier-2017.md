@@ -34,4 +34,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 15. Fusionner collecticiel et évaluation (+ ! dossier cacher)
 16. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
 17. Quid du cours ?
-
+18. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
