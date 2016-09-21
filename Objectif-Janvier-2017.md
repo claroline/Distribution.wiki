@@ -25,14 +25,15 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
 7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
 8. Gestion des utilisateurs Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
-9. Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
-10. Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
-11. Gestion des widgets : peu intuitif.
-12. Widget résultat et badges : pourquoi pas dans le bureau ?
-13. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
-14. Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
-15. Fusionner collecticiel et évaluation (+ ! dossier cacher)
-16. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
-17. Quid du cours ?
-18. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
-19. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
+9. Administration : penser un côté technique et un côté pedago; réorganisation 
+* Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
+* Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
+10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
+11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
+12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
+13. Fusionner collecticiel et évaluation (+ ! dossier cacher)
+14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
+15. Quid du cours ?
+16. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
+17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
+18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin.
