@@ -17,23 +17,23 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 # Fonctionnel
 
-1. Supprimer la ressource de type activité
-2. Refonte de l'administration
-3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
-4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
-5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
-6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
-7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
-8. Gestion des utilisateurs Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
-9. Administration : penser un côté technique et un côté pedago; réorganisation 
-* Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
-* Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
-10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
-11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
-12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
-13. Fusionner collecticiel et évaluation (+ ! dossier cacher)
-14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
-15. Quid du cours ?
-16. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
-17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
-18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin.
+* Supprimer la ressource de type activité
+* Refonte de l'administration
+* Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
+* Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
+* Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
+* Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
+* Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
+* Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
+* Administration : penser un côté technique et un côté pedago; réorganisation 
+- Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
+- Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
+* Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
+* Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
+* Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
+* Fusionner collecticiel et évaluation (+ ! dossier cacher)
+* échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
+* Quid du cours ?
+* Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
+* Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
+* Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
