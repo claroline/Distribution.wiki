@@ -39,3 +39,5 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
 19. Refonte de l'espace personnel https://github.com/claroline/Distribution/issues/205
 20. Refonte de la vue liste dans le gestionnaire
+21. Harmonisation des interfaces
+22. Notifications : personnalisaton
