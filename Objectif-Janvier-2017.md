@@ -35,7 +35,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 13. Fusionner collecticiel et évaluation (+ ! dossier cacher)
 14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
 15. Quid du cours ?
-16. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA.
+16. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA + différencier les ressources à créer et les ressources à importer.
 17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
 19. Refonte de l'espace personnel https://github.com/claroline/Distribution/issues/205
