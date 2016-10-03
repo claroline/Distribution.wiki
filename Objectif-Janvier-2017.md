@@ -42,3 +42,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 20. Refonte de la vue liste dans le gestionnaire
 21. Harmonisation des interfaces
 22. Notifications : personnalisaton
+23. Gestion des "passages de classe" -> Peut-être une fonction changement dans groupe dans l'import CSV ?
