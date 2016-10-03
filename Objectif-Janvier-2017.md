@@ -45,3 +45,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 23. Gestion des "passages de classe" -> Peut-être une fonction changement dans groupe dans l'import CSV ?
 24. Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
 25. Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
+26. Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations)
