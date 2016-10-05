@@ -47,3 +47,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 25. Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
 26. Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations
 27. Quand un utilisateur est supprimé,ses questions restent dans la plateforme mais n'ont plus de propriétaire et ne peuvent plus être éditées ni partagées. 
+28. Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. 
