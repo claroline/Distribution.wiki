@@ -21,7 +21,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 2.  Refonte de l'administration:
 
-=> découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)
 
 3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
 4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
@@ -68,5 +67,8 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 *ressources particulières*
 
 * Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
+
+**Réorganisation du menu "administration"**
+* Découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
 
 
