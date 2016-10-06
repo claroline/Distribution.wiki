@@ -70,7 +70,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Compléter /paramètres/layout/mail avec par exemple le mail de réinitialisation de mot de passe. 
 
 *Gestion de l'apparence*
-*Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. + réflexion sur le thème enfant (cf https://github.com/claroline/Distribution/issues/1336)
+* Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. + réflexion sur le thème enfant (cf https://github.com/claroline/Distribution/issues/1336)
 
 
 **Dashboard**
