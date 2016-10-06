@@ -21,11 +21,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 
 
-
-7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
-
-9. Administration : penser un côté technique et un côté pedago; réorganisation 
- - Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
  - Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
 10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
 11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
@@ -53,37 +48,46 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 34. Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 
 **Ressources:** 
-*généralités*
+
+*Généralités*
 * Supprimer la ressource de type activité
 * Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
 * Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
 * Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
 
-*ressources particulières*
+*Ressources particulières*
 
 * Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
 * Fusionner collecticiel et évaluation (+ ! dossier cacher)
 
 
 **Réorganisation de l' "administration"**
+
 *Menu d'amnistration*
 * Découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
+* /Paramètres/Général bouton radio url portfolio (ticket TODO) -> problème d'affichage
+
 *Gestion des users*
 * Gestion des users ajouter colonne rôle + colonne orga + supprimer l'action "i"
 * Modification des intitulés dans le menu gestion des users (exemple : importation/supression par lots , facettes ?)
 * Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
+* Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour) + mise à jour sur le code admin -> Choix du champ de référence ?
+* Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
 
 **Dashboard**
+
 *Fonctionnalités*
 
 * Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
 
 **Outils**
+
 *Contacts*
 
 * Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
 
 **TinyMCE**
+
 * Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ? -> Dans l'import (cf icône feuille) case à cocher ne pas importer dans les ressources (par défaut) qui cache le menu "import" et stock dans un dossier par défaut innaccessible aux users.
 * Redondance entre icône "dossier" et "feuille" et le menu "insérer"
 * Tableaux uniquement accessible en plein écran ! Possibilité de changer ça. 
