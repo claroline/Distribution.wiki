@@ -55,3 +55,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
 32. Gestion des users ajouter colonne rôle + colonne orga.
+33. Modification des intitulés dans le menu gestion des users
