@@ -54,4 +54,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 29. Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
-32. Gestion des users ajouter colonne rôle.
+32. Gestion des users ajouter colonne rôle + colonne orga.
