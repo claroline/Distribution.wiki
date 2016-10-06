@@ -21,7 +21,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 
 
- - Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
+
 10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
 11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
 12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
@@ -73,6 +73,10 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
 * Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour) + mise à jour sur le code admin -> Choix du champ de référence ?
 * Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
+
+*Gestion des widgets*
+* Pouvoir choisir la visibilité du widget bureau et/ou WS -> widget actuellement uniquement accessibles dans les WS, il faudra pouvoir choisir quel profil peut les créer.
+* Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de données pour vous"
 
 **Dashboard**
 
