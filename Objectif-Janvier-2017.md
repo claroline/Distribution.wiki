@@ -19,10 +19,9 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 # Fonctionnel
 
 
-3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
-4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
-5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
-6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
+
+
+
 7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
 
 9. Administration : penser un côté technique et un côté pedago; réorganisation 
@@ -74,4 +73,18 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Modification des intitulés dans le menu gestion des users (exemple : importation/supression par lots , facettes ?)
 * Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
 
+**Dashboard**
+*Fonctionnalités*
+
+* Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
+
+**Outils**
+*Contacts*
+
+* Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
+
+**TinyMCE**
+* Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ? -> Dans l'import (cf icône feuille) case à cocher ne pas importer dans les ressources (par défaut) qui cache le menu "import" et stock dans un dossier par défaut innaccessible aux users.
+* Redondance entre icône "dossier" et "feuille" et le menu "insérer"
+* Tableaux uniquement accessible en plein écran ! Possibilité de changer ça. 
 
