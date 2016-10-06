@@ -19,14 +19,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 # Fonctionnel
 
 
-
-
-
-12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
-
-14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
-
-
 17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
 19. Refonte de l'espace personnel https://github.com/claroline/Distribution/issues/205
@@ -81,7 +73,8 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 *Création d'un menu gestion des archives*
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
-* Gestion des rôles qui peuvent visualiser les archives
+* Gestion des rôles qui peuvent visualiser les archives.
+
 
 **Dashboard**
 
@@ -101,3 +94,12 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Redondance entre icône "dossier" et "feuille" et le menu "insérer"
 * Tableaux uniquement accessible en plein écran ! Possibilité de changer ça. 
 
+**Charte graphique**
+* Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
+
+**Espace personnel**
+* Refonte de l'espace perso -> mise en évidence des outils. Supprimer le WS perso et ne garder que les outils et les ressources ?
+
+# En réflexion
+
+* Echelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) ) => Même principe que la banque de questions ???
