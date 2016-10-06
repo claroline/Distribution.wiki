@@ -19,9 +19,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 # Fonctionnel
 
 
-2.  Refonte de l'administration:
-
-
 3. Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
 4. Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
 5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
@@ -34,9 +31,9 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
 11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
 12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
-13. Fusionner collecticiel et évaluation (+ ! dossier cacher)
+
 14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
-15. Quid du cours ?
+
 
 17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
@@ -53,8 +50,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
-32. Gestion des users ajouter colonne rôle + colonne orga.
-33. Modification des intitulés dans le menu gestion des users
+
 34. Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 
 **Ressources:** 
@@ -67,8 +63,15 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 *ressources particulières*
 
 * Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
+* Fusionner collecticiel et évaluation (+ ! dossier cacher)
 
-**Réorganisation du menu "administration"**
+
+**Réorganisation de l' "administration"**
+*Menu d'amnistration*
 * Découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
+*Gestion des users*
+* Gestion des users ajouter colonne rôle + colonne orga + supprimer l'action "i"
+* Modification des intitulés dans le menu gestion des users (exemple : importation/supression par lots , facettes ?)
+* Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
 
 
