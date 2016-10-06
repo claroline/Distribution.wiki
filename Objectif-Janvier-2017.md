@@ -56,3 +56,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
 32. Gestion des users ajouter colonne rôle + colonne orga.
 33. Modification des intitulés dans le menu gestion des users
+34. Tag "archives" -> quelles actions ?
