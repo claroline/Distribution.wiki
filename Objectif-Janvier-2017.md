@@ -19,18 +19,10 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 # Fonctionnel
 
 
-17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
+
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
-19. Refonte de l'espace personnel https://github.com/claroline/Distribution/issues/205
-20. Refonte de la vue liste dans le gestionnaire
-21. Harmonisation des interfaces
-22. Notifications : personnalisaton
-23. Gestion des "passages de classe" -> Peut-être une fonction changement dans groupe dans l'import CSV ?
-24. Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
-25. Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
-26. Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations
-27. Quand un utilisateur est supprimé,ses questions restent dans la plateforme mais n'ont plus de propriétaire et ne peuvent plus être éditées ni partagées. 
-28. Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. 
+
+
 
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
@@ -44,11 +36,14 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
 * Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
 * Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
+* Remplacer le point rouge (NDLR ressource déjà accèdée ou non) par une mise en gras ou un icône plus clair. 
 
 *Ressources particulières*
 
 * Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
 * Fusionner collecticiel et évaluation (+ ! dossier cacher)
+* Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
+* Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
 
 
 **Réorganisation de l' "administration"**
@@ -63,6 +58,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
 * Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour) + mise à jour sur le code admin -> Choix du champ de référence ?
 * Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
+* Gestion des "passages de classe" -> Peut-être une fonction changement dans l'import CSV qui supprime l'ancien groupe et ajoute le nouveau. Possibilité de changer également depuis la liste des users ?
 
 *Gestion des widgets*
 * Pouvoir choisir la visibilité du widget bureau et/ou WS -> widget actuellement uniquement accessibles dans les WS, il faudra pouvoir choisir quel profil peut les créer.
@@ -74,6 +70,12 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 *Création d'un menu gestion des archives*
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 * Gestion des rôles qui peuvent visualiser les archives.
+
+*Layout Mail*
+* Compléter /paramètres/layout/mail avec par exemple le mail de réinitialisation de mot de passe. 
+
+*Gestion de l'apparence*
+*Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. + réflexion sur le thème enfant (cf https://github.com/claroline/Distribution/issues/1336)
 
 
 **Dashboard**
@@ -87,6 +89,14 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 *Contacts*
 
 * Intégration du chat : Intégrer le chat one to one avec visibilité de qui est présent et où
+
+*Gestion des réservations*
+* Changer le terme ressources.
+* Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations)
+
+*Banque de questions*
+* Quand un utilisateur est supprimé,ses questions restent dans la plateforme mais n'ont plus de propriétaire et ne peuvent plus être éditées ni partagées. 
+
 
 **TinyMCE**
 
@@ -103,3 +113,4 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 # En réflexion
 
 * Echelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) ) => Même principe que la banque de questions ???
+* Notifications : personnalisaton -> Déjà commencé.
