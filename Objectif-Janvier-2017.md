@@ -51,7 +51,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 26. Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations
 27. Quand un utilisateur est supprimé,ses questions restent dans la plateforme mais n'ont plus de propriétaire et ne peuvent plus être éditées ni partagées. 
 28. Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. 
-29. Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
+
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
 32. Gestion des users ajouter colonne rôle + colonne orga.
@@ -63,8 +63,10 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Supprimer la ressource de type activité
 * Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
 * Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
-* Revoir la cohérence de l'affichage (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
+* Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
 
-*ressources particulière*
+*ressources particulières*
+
+* Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
 
 
