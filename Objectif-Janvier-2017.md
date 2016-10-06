@@ -28,7 +28,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 5. Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ?
 6. Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour)
 7. Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre)
-8. Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ?
+
 9. Administration : penser un côté technique et un côté pedago; réorganisation 
  - Administration/Paramètres/Général bouton radio url portfolio (ticket TODO)
  - Administration / Inscription à des espaces d'activités : on a tendance à cliquer sur l'espace d'activité pour le sélectionner plutôt que d'utiliser la checkbox à droite + fonctionnalité d'inscription de marche pas (cf. ticket #1137)
@@ -38,7 +38,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 13. Fusionner collecticiel et évaluation (+ ! dossier cacher)
 14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
 15. Quid du cours ?
-16. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA + différencier les ressources à créer et les ressources à importer.
+
 17. Gestion des layouts de mails plateforme ( cf réinitialisation du mot de passe)
 18. Rôle dans les EA : avoir un système similaire à la gestion des rôles admin. A minima, avoir un endroit où il est possible de voir tous les droits d'un rôle donné (lien clicable dans la vue de config d'un role qui montrerai le détail des droits (outils + resources))
 19. Refonte de l'espace personnel https://github.com/claroline/Distribution/issues/205
@@ -58,6 +58,13 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 33. Modification des intitulés dans le menu gestion des users
 34. Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 
-*Ressources:*
+**Ressources:** 
+*généralités*
 1. Supprimer la ressource de type activité
+2. Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
+3. Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
+4. Revoir la cohérence de l'affichage (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
+
+*ressources particulière*
+
 
