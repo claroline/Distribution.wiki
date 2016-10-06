@@ -18,7 +18,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 # Fonctionnel
 
-1. Supprimer la ressource de type activité
+
 2.  Refonte de l'administration:
 
 => découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)
@@ -57,4 +57,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 32. Gestion des users ajouter colonne rôle + colonne orga.
 33. Modification des intitulés dans le menu gestion des users
 34. Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
+
+*Ressources:*
+1. Supprimer la ressource de type activité
 
