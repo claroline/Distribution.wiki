@@ -22,8 +22,6 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 
 
-10. Gestion des widgets : peu intuitif.Widget résultat et badges : pourquoi pas dans le bureau ?
-11. Gestion des Tags : pourquoi si je peux supprimer un tag, ne puis-je pas le remplacer (on peut imaginer que la gestion des tags, sert aussi à éliminer les tags trop proches et donc il faut pouvoir le remplacer) ?
 12. Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
 
 14. échelle d'évaluation (homogénéisation au sein de la plateforme (exo + eval, résultat, bulletin, tableau bord ...) )
@@ -45,7 +43,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 30. Safari sur Ipad => problème de connection.
 31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
 
-34. Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
+
 
 **Ressources:** 
 
@@ -77,6 +75,13 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 *Gestion des widgets*
 * Pouvoir choisir la visibilité du widget bureau et/ou WS -> widget actuellement uniquement accessibles dans les WS, il faudra pouvoir choisir quel profil peut les créer.
 * Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de données pour vous"
+
+*Gestion des tags*
+* Pouvoir éditer le nom du tag.
+
+*Création d'un menu gestion des archives*
+* Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
+* Gestion des rôles qui peuvent visualiser les archives
 
 **Dashboard**
 
