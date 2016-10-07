@@ -37,7 +37,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Fusionner collecticiel et évaluation (+ ! dossier cacher)
 * Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
 * Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
-* Implémenter les nouveaux types de question => outils d'administration pour limiter le nombre de type de question qui sont proposés au concepteurs d'exercices)
+* Implémenter les nouveaux types de question => outil de gestion dans l'administration pour limiter le nombre de type de question qui sont proposés au concepteurs d'exercices)
 
 **Réorganisation de l'administration**
 
