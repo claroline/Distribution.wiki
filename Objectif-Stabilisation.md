@@ -39,7 +39,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
 
 
-**Réorganisation de l' "administration"**
+**Réorganisation de l'administration**
 
 *Menu d'amnistration*
 * Découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
@@ -59,6 +59,9 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 
 *Gestion des tags*
 * Pouvoir éditer le nom du tag.
+
+*Gestion des WS*
+Possibilités de classer les WS dans des catégories ou alors de pouvoir filtre sur les tags lors d'une recherche.
 
 *Création d'un menu gestion des archives*
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
