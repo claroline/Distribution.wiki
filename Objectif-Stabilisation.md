@@ -25,7 +25,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 **Ressources:** 
 
 *Généralités*
-* Supprimer la ressource de type activité
+* Supprimer la ressource de type activité => quid de référentiel de compétence ? possibilité de le lier à tout type de ressource ?
 * Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
 * Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
 * Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
