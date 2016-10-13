@@ -66,9 +66,6 @@ _à développer_
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 * Gestion des rôles qui peuvent visualiser les archives.
 
-*Layout Mail*
-* Compléter /paramètres/layout/mail avec par exemple le mail de réinitialisation de mot de passe. 
-
 **Dashboard**
 
 *Fonctionnalités*
