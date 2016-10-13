@@ -31,8 +31,7 @@ Faire des tickets :
 
 *Généralités*
 
-* Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
-* Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles)
+* Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles) différencier import et création de ressource
 * Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
 * Remplacer le point rouge (NDLR ressource déjà accèdée ou non) par une mise en gras ou un icône plus clair. 
 
@@ -66,7 +65,10 @@ Faire des tickets :
 * Pouvoir éditer le nom du tag.
 
 *Gestion des WS*
-Possibilités de classer les WS dans des catégories ou alors de pouvoir filtrer sur les tags lors d'une recherche.
+
+* Possibilités de classer les WS dans des catégories ou alors de pouvoir filtrer sur les tags lors d'une recherche.
+* Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
+http://claroline-master.travis-build.claroline.net/workspaces/tool/properties/25/tool/3/config
 
 *Création d'un menu gestion des archives*
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
