@@ -57,11 +57,6 @@ Faire des tickets :
 * Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
 * Gestion des "passages de classe" -> Peut-être une fonction changement dans l'import CSV qui supprime l'ancien groupe et ajoute le nouveau. Possibilité de changer également depuis la liste des users ?
 
-*Gestion des widgets*
-
-* Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de donnée*Gestion des widgets*
-
-* Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de données pour vous"
 
 *Gestion des tags*
 * Pouvoir éditer le nom du tag.
@@ -89,10 +84,6 @@ _à développer_
 *Gestion des réservations*
 * Changer le terme ressources.
 * Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations)
-
-*Banque de questions*
-* Quand un utilisateur est supprimé,ses questions restent dans la plateforme mais n'ont plus de propriétaire et ne peuvent plus être éditées ni partagées. 
-
 
 **TinyMCE**
 
