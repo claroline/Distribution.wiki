@@ -52,6 +52,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 * Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour) + mise à jour sur le code admin -> Choix du champ de référence ?
 * Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
 * Gestion des "passages de classe" -> Peut-être une fonction changement dans l'import CSV qui supprime l'ancien groupe et ajoute le nouveau. Possibilité de changer également depuis la liste des users ?
+* Quand import, si 2 éléments "unique" (exple n° administratif/ mail) pouvoir dire à l'admin, ces 2 utilisateurs ont le même numéro/mail est ce normal, on garde, on écrase ?
 
 *Gestion des widgets*
 * Pouvoir choisir la visibilité du widget bureau et/ou WS -> widget actuellement uniquement accessibles dans les WS, il faudra pouvoir choisir quel profil peut les créer.
