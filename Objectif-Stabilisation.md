@@ -58,17 +58,13 @@ Faire des tickets :
 * Gestion des "passages de classe" -> Peut-être une fonction changement dans l'import CSV qui supprime l'ancien groupe et ajoute le nouveau. Possibilité de changer également depuis la liste des users ?
 
 *Gestion des widgets*
-* Pouvoir choisir la visibilité du widget bureau et/ou WS -> widget actuellement uniquement accessibles dans les WS, il faudra pouvoir choisir quel profil peut les créer.
+
+* Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de donnée*Gestion des widgets*
+
 * Quid des widgets qui agrégent des infos persos (mes notes, mes formations) quand visible en anonyme -> Afficher un message du genre "pas d'affichage de données pour vous"
 
 *Gestion des tags*
 * Pouvoir éditer le nom du tag.
-
-*Gestion des WS*
-
-* Possibilités de classer les WS dans des catégories ou alors de pouvoir filtrer sur les tags lors d'une recherche.
-* Gestion des utilisateurs / Gestion des ressources de l'espace personnel ??? -> possibilité de limiter les ressources à créer par les utilisateurs ? -> Pour le moment uniquement possible d'autoriser l'édition des droits.
-http://claroline-master.travis-build.claroline.net/workspaces/tool/properties/25/tool/3/config
 
 *Création d'un menu gestion des archives*
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
