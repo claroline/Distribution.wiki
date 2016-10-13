@@ -16,6 +16,7 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 5. Stockage des logs : Permettre de stocker les logo dans une bd (NoSQL) spécifique à la place de la table de log (option)
 6. Généraliser l'usage de UUIDs dans la plateforme (https://github.com/claroline/Distribution/issues/343)
 7. Gestion envoie de mail : avec template voir https://mjml.io/
+8. Revoir la gestion des thèmes
 
 Faire des tickets : 
 * Safari sur Ipad => problème de connection.
