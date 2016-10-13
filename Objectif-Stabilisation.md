@@ -27,17 +27,17 @@ Faire des tickets :
 
 *Supression de la ressource activité*
 
-* quid de référentiel de compétence ? possibilité de le lier à tout type de ressource ?
+* quid de référentiel de compétence ? possibilité de le lier à tout type de ressource ? (voir avec steph)
 
 *Généralités*
 
 * Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles) différencier import et création de ressource
 * Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
-* Remplacer le point rouge (NDLR ressource déjà accèdée ou non) par une mise en gras ou un icône plus clair. 
+* Remplacer le point rouge (NDLR ressource déjà accèdée ou non) par une mise en gras ou un icône plus clair. => Revoir l'ergonomie des ressources.
 
 *Ressources particulières*
 
-* Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ?
+* Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ? (faire ticket)
 * Fusionner collecticiel et évaluation (+ ! dossier cacher)
 * Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
 * Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
@@ -46,7 +46,7 @@ Faire des tickets :
 **Réorganisation de l'administration**
 
 *Menu d'amnistration*
-* Découpage du menu en 4 parties : technique, organisationnelle, personnalisation et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
+* Découpage du menu en 2 parties : Administration plateforme : technique et personnalisation  et gestion plateforme : organisationnelle et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
 * /Paramètres/Général bouton radio url portfolio (ticket TODO) -> problème d'affichage
 
 *Gestion des users*
