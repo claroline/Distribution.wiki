@@ -16,11 +16,12 @@ Voici la liste des éléments à prendre en compte pour la stabilisation de la p
 5. Stockage des logs : Permettre de stocker les logo dans une bd (NoSQL) spécifique à la place de la table de log (option)
 6. Généraliser l'usage de UUIDs dans la plateforme (https://github.com/claroline/Distribution/issues/343)
 7. Gestion envoie de mail : avec template voir https://mjml.io/
+
+Faire des tickets : 
+* Safari sur Ipad => problème de connection.
+* Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
+
 # Fonctionnel
-
-30. Safari sur Ipad => problème de connection.
-31. Menu utilisateur calendrier nécessite d'être verouillé pour être visible.
-
 
 **Ressources:** 
 
