@@ -48,7 +48,6 @@ Faire des tickets :
 
 *Menu d'amnistration*
 * Découpage du menu en 2 parties : Administration plateforme : technique et personnalisation  et gestion plateforme : organisationnelle et outils (pédagogique)+ gestion des droits d'accès par outil (déjà le cas) mais aussi par sous-menu.
-* /Paramètres/Général bouton radio url portfolio (ticket TODO) -> problème d'affichage
 
 *Gestion des users*
 * Gestion des users ajouter colonne rôle + colonne orga + supprimer l'action "i"
@@ -68,15 +67,12 @@ Faire des tickets :
 * Pouvoir éditer le nom du tag.
 
 *Création d'un menu gestion des archives*
+_à développer_
 * Tag "archives" sur WS ou user-> retire des listes (donc non visible mais accessibles). Possibilité de cocher une case au niveau des listes/recherches pour inclure les archives + dans widget mes workspaces possibilité d'ajouter un onglets "archives"
 * Gestion des rôles qui peuvent visualiser les archives.
 
 *Layout Mail*
 * Compléter /paramètres/layout/mail avec par exemple le mail de réinitialisation de mot de passe. 
-
-*Gestion de l'apparence*
-* Quid du thème d'une plateforme. Pourquoi avoir retiré le formulaire ? Ne pourrions-nous pas le remettre avec un formulaire. + réflexion sur le thème enfant (cf https://github.com/claroline/Distribution/issues/1336)
-
 
 **Dashboard**
 
