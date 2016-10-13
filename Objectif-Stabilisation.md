@@ -26,7 +26,7 @@ Faire des tickets :
 
 **Ressources:** 
 
-*Supression de la ressource activité*
+*Suppression de la ressource activité*
 
 * quid de référentiel de compétence ? possibilité de le lier à tout type de ressource ? (voir avec steph)
 
