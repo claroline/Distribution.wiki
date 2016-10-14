@@ -28,21 +28,21 @@ Faire des tickets :
 
 *Suppression de la ressource activité*
 
-* quid de référentiel de compétence ? possibilité de le lier à tout type de ressource ? (voir avec steph)
+* quid de référentiel de compétences ? possibilité de le lier à tout type de ressource ? (voir avec steph)
 
 *Généralités*
 
-* Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibiliter de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles) différencier import et création de ressource
-* Revoir la cohérence de l'affichage des ressources (cf les proporisiont de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
+* Réorganisation du menu ressources + choix par admin des ressources créables ds les EA -> Possibilité de créer des templates de listes de ressources (avec séparateurs). Chaque WS pourrait donc se voir attribuer une liste spécifique (organisation et contenu des ressources disponibles) différencier import et création de ressource
+* Revoir la cohérence de l'affichage des ressources (cf les propositions de Philippe -> https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=Harmonisation)
 * Remplacer le point rouge (NDLR ressource déjà accèdée ou non) par une mise en gras ou un icône plus clair. => Revoir l'ergonomie des ressources.
 
 *Ressources particulières*
 
-* Dans l'éditeur de texte l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ? (faire ticket)
+* Dans l'éditeur de texte, l'import d'une ressource ne permet pas de stocker à la racine d'un WS. Normal ? (faire ticket)
 * Fusionner collecticiel et évaluation (+ ! dossier cacher)
-* Dans une chat room pouvoir déterminer début et fin de l'ouverture (disponibilité)
+* Dans une chat room, pouvoir déterminer début et fin de l'ouverture (disponibilité)
 * Quid de la fonction inscrire des utilisateurs dans l'administation du chat ? Cf discussion avec Nico -> Avec le script d'inscription, la seule utilité de ce menu est d'associer une couleur à un utilisateur. Cette fonction devrait être accessible par l'utilisateur ( profil ? dans le chat ?)
-* Implémenter les nouveaux types de question => outil de gestion dans l'administration pour limiter le nombre de type de question qui sont proposés au concepteurs d'exercices)
+* Implémenter les nouveaux types de questions => outil de gestion dans l'administration pour limiter le nombre de types de question qui sont proposés aux concepteurs d'exercices)
 
 **Réorganisation de l'administration**
 
@@ -52,9 +52,9 @@ Faire des tickets :
 *Gestion des users*
 * Gestion des users ajouter colonne rôle + colonne orga + supprimer l'action "i"
 * Modification des intitulés dans le menu gestion des users (exemple : importation/supression par lots , facettes ?)
-* Dans importation par lot ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existante même si elles sont vides. 
+* Dans importation par lots, ajouter dans le cadre d'information que le fichier doit être codé en utf8 + préciser que toutes doivent être existantes, même si elles sont vides. 
 * Import CSV d'utilisateurs simplifier le choix des méthodes ( création vs création et mise à jour) + mise à jour sur le code admin -> Choix du champ de référence ?
-* Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôle depuis le tableau mais suppression depuis le menu déroulant ?
+* Gestion des utilisateurs quid du menu déroulant avec la liste à cocher des rôles ? (ne fonctionne pas + difficile à comprendre) -> Ajout de rôles depuis le tableau mais suppression depuis le menu déroulant ?
 * Gestion des "passages de classe" -> Peut-être une fonction changement dans l'import CSV qui supprime l'ancien groupe et ajoute le nouveau. Possibilité de changer également depuis la liste des users ?
 
 
@@ -70,7 +70,7 @@ _à développer_
 
 *Fonctionnalités*
 
-* Traquer le temps : Prévoir de pouvoir traquer le temps passer par les utilisateurs dans les différentes ressources/outils de la plateforme
+* Traquer le temps : Prévoir de pouvoir traquer le temps passé par les utilisateurs dans les différentes ressources/outils de la plateforme
 
 **Outils**
 
@@ -80,13 +80,13 @@ _à développer_
 
 *Gestion des réservations*
 * Changer le terme ressources.
-* Calendrier des réservations -> affichage par defaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations)
+* Calendrier des réservations -> affichage par défaut de la semaine plutôt que le mois. Ajouter la possibilité de définir heure de début et de fin du calendrier (limitation de la période des réservations)
 
 **TinyMCE**
 
-* Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique, pourrait-on simplifier ? -> Dans l'import (cf icône feuille) case à cocher ne pas importer dans les ressources (par défaut) qui cache le menu "import" et stock dans un dossier par défaut innaccessible aux users.
+* Quid de la gestion des médias (image, vidéo) utilisé dans les tinymce n'ayant pas d'apport pédagogique? Pourrait-on simplifier ? -> Dans l'import (cf icône feuille) case à cocher ne pas importer dans les ressources (par défaut) qui cache le menu "import" et stock dans un dossier par défaut innaccessible aux users.
 * Redondance entre icône "dossier" et "feuille" et le menu "insérer"
-* Tableaux uniquement accessible en plein écran ! Possibilité de changer ça. 
+* Tableaux uniquement accessibles en plein écran ! Possibilité de changer ça. 
 
 **Charte graphique**
 * Charte graphique : Essayer d'avoir un seul fonctionnement dans toute la plateforme (je dois enregistrer en fin de modification/enregistrement automatique après modif ; pour modifier/configurer un élément je clique dessus ou je clique sur le bouton modifier : exple http://claroline-master.travis-build.claroline.net/competencies/frameworks#)
