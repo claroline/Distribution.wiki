@@ -7,6 +7,7 @@
 * navigation pages : 
 **[http://claroline-master.travis-build.claroline.net/admin/open/user_management#/users]
 **[http://claroline-master.travis-build.claroline.net/admin/open/platform_logs]
+** ''côté gauche'' :[http://claroline-master.travis-build.claroline.net/forum/category/4/subjects/page/1/max]
 
 * Affichage du nombre de page : 
 **[http://claroline-master.travis-build.claroline.net/admin/open/claroline_cursus_tool#/sessions]
