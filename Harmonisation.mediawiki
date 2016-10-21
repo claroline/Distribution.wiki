@@ -1,9 +1,9 @@
-* validation de changements:
-**ok/annuler à gauche: [http://claroline-master.travis-build.claroline.net/admin/parameters/general]
-**retour à gauche: [http://claroline-master.travis-build.claroline.net/admin/admin/desktop/home/lock/management]
-**rien: [http://claroline-master.travis-build.claroline.net/admin/roles/tools/index]
+* validation de changements :
+**ok/annuler à gauche : [http://claroline-master.travis-build.claroline.net/admin/parameters/general]
+**retour à gauche : [http://claroline-master.travis-build.claroline.net/admin/admin/desktop/home/lock/management]
+**rien : [http://claroline-master.travis-build.claroline.net/admin/roles/tools/index]
 
-* navigation pages: 
+* navigation pages : 
 **[http://claroline-master.travis-build.claroline.net/admin/open/user_management#/users]
 **[http://claroline-master.travis-build.claroline.net/admin/open/platform_logs]
 
@@ -12,6 +12,6 @@
 **[http://claroline-master.travis-build.claroline.net/admin/open/user_management#/users]
 **[http://claroline-master.travis-build.claroline.net/admin/open/workspace_management]
 
-* Choisir un type de filtre/recherche
+* Choisir un type de filtre/recherche :
 **[http://claroline-master.travis-build.claroline.net/admin/open/claroline_cursus_tool#/sessions]
 **[http://claroline-master.travis-build.claroline.net/admin/open/workspace_management]
