@@ -1,7 +1,8 @@
 * validation de changements :
-**ok/annuler à gauche : [http://claroline-master.travis-build.claroline.net/admin/parameters/general]
-**retour à gauche : [http://claroline-master.travis-build.claroline.net/admin/admin/desktop/home/lock/management]
-**rien : [http://claroline-master.travis-build.claroline.net/admin/roles/tools/index]
+**''ok/annuler à gauche'' : [http://claroline-master.travis-build.claroline.net/admin/parameters/general]
+**''retour à gauche'' : [http://claroline-master.travis-build.claroline.net/admin/admin/desktop/home/lock/management]
+**''rien'' : [http://claroline-master.travis-build.claroline.net/admin/roles/tools/index]
+**''valider'' : [http://claroline-master.travis-build.claroline.net/innovacollecticielbundle/4/edit/common]
 
 * navigation pages : 
 **[http://claroline-master.travis-build.claroline.net/admin/open/user_management#/users]
