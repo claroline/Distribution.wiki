@@ -15,3 +15,4 @@
 * Choisir un type de filtre/recherche :
 **[http://claroline-master.travis-build.claroline.net/admin/open/claroline_cursus_tool#/sessions]
 **[http://claroline-master.travis-build.claroline.net/admin/open/workspace_management]
+**[http://claroline-master.travis-build.claroline.net/desktop/tool/open/resource_manager#resources/83]
