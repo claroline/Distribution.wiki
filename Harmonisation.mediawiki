@@ -14,4 +14,4 @@
 
 * Choisir un type de filtre/recherche
 **[http://claroline-master.travis-build.claroline.net/admin/open/claroline_cursus_tool#/sessions]
-**[claroline-master.travis-build.claroline.net/admin/open/workspace_management]
+**[http://claroline-master.travis-build.claroline.net/admin/open/workspace_management]
