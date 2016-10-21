@@ -1,6 +1,7 @@
 === Bandeau titre ===
 
-[http://www.crea-tice.org/mediawiki/index.php?title=Harmonisation_des%C3%A9crans#Exemples_de_deux_outils_.28Contacts_et_Equipe.29]
+*[http://www.crea-tice.org/mediawiki/index.php?title=Harmonisation_des%C3%A9crans#Exemples_de_deux_outils_.28Contacts_et_Equipe.29]
+*tickets harmonisation : [https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20harmonisation]
 
 === Hétérogénéités relevées (non-exhaustif) ===
 
