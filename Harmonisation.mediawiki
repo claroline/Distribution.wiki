@@ -1,8 +1,8 @@
-== Bandeau titre ==
+=== Bandeau titre ===
 
 [http://www.crea-tice.org/mediawiki/index.php?title=Harmonisation_des%C3%A9crans#Exemples_de_deux_outils_.28Contacts_et_Equipe.29]
 
-==Hétérogénéités relevées (non-exhaustif) ==
+=== Hétérogénéités relevées (non-exhaustif) ===
 
 * validation de changements :
 **''ok/annuler à gauche'' : [http://claroline-master.travis-build.claroline.net/admin/parameters/general]
