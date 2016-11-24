@@ -2,6 +2,9 @@
 
 *[http://www.crea-tice.org/mediawiki/index.php?title=Harmonisation_des%C3%A9crans#Exemples_de_deux_outils_.28Contacts_et_Equipe.29]
 *tickets harmonisation : [https://github.com/claroline/Distribution/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20harmonisation]
+* la barre de menu du haut se décale sur la droite par rapport au bureau lorsque le menu utilisateur est accessible sur la page;
+* Cliquer sur claroline dans la barre du haut ramène sur un formulaire sans explication. Je (nlko) m'attendais à arriver sur le bureau ou sur une page d'accueil;
+* Dans le menu de gauche il y a «se connecter en tant que», est-se que «aperçu en tant que» (comme dans facebook) ne serait pas mieux.
 
 === Hétérogénéités relevées (non-exhaustif) ===
 
