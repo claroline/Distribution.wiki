@@ -25,3 +25,12 @@
 **[http://claroline-master.travis-build.claroline.net/admin/open/claroline_cursus_tool#/sessions]
 **[http://claroline-master.travis-build.claroline.net/admin/open/workspace_management]
 **[http://claroline-master.travis-build.claroline.net/desktop/tool/open/resource_manager#resources/83]
+
+==== Breadcrumbs incohérent entre les pages ====
+À mon avis (nlko) il devrait y avoir un breadcrumb sur toute les pages avec le Bureau comme racine.
+État actuel :
+* Bureau pas de breadcrumb;
+* Agenda breadcrumb avec bureau comme racine;
+* Espace personnel : breadcrumb avec comme racine mes espaces d’activités;
+* Parcours : breadcrumb avec comme racine le parcours en cours. 
+* ...
