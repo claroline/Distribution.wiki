@@ -37,3 +37,6 @@
 * Espace personnel : breadcrumb avec comme racine mes espaces d’activités;
 * Parcours : breadcrumb avec comme racine le parcours en cours. 
 * ...
+
+==== Parcours ====
+* Pour retirer une ressource d'un parcours, il serait préférable de nommer différemment le bouton («supprimer» laisse penser que l'on détruit la ressource)
