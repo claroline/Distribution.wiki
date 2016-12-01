@@ -1,5 +1,6 @@
 Welcome to the Distribution wiki!
 
-Release note : 
+Release notes : 
 
-[16.05](https://github.com/claroline/Distribution/wiki/16.05-Release-note)
+- [16.05](release-notes/16.05)
+- [16.09](release-notes/16.09)
