@@ -6,4 +6,4 @@
 - Documentation
  - API
  - [User Interface](User-Interface)
-- Current objectives
+- Projects
