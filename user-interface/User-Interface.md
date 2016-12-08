@@ -108,7 +108,19 @@ It's not really needed and it can make the breadcrumb lighter.
 ### Title
 ### Actions
 
-## Content
+## Components
+
+### Table
+
+### Widget
+
+## Common pages
+
+### Tool
+
+### Resource
+
+### List
 
 # Footer
 
