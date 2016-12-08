@@ -111,3 +111,12 @@ So there is no need to always display it on screen.
 # Icons
 ## Tools
 ## Resources
+
+
+# Theme
+
+- plugins must have to themes variables and be compiles with the current theme values.
+- JS should have access to theme variables and values.
+
+We may need an abstraction layer in our theme system to avoid a too big adherence to LESS and facilitate migration 
+to SASS if we want to.
