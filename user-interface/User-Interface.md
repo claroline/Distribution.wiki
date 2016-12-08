@@ -6,10 +6,23 @@
 - [ ] **[easy]** add a "no workspace selected" in the menu when on desktop (to explicit the icon)
 - [ ] **[easy]** add an icon to the "administration" link. Maybe we don't need the label ?
 
+- [ ] move the help link in the user menu
+
+It's commonly where we find it in applications.
+
+It can help simplifying the the top bar. But anonymous have not access to this part. 
+
 ## User menu
 
-- [ ] display the avatar of the user in the top bar. It's a common feature in applications (Google, GitHub, Sensio, etc.).
-- [ ] do do not display the full name (if we really want it, we might display it in the dropdown like GitHub) : this info is not important and it can break the display if User has a long name.
+- [ ] display the avatar of the user in the top bar. 
+
+It's a common feature in applications (Google, GitHub, Sensio, etc.).
+
+- [ ] do do not display the full name 
+
+This info is not important and it can break the display if User has a long name.
+If we really want it, we might display it in the dropdown like GitHub.
+
 - [ ] Adapt menu to look like user menu in : https://almsaeedstudio.com/themes/AdminLTE/index2.html
 
 # User alerts
