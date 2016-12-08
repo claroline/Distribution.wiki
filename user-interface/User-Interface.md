@@ -62,13 +62,11 @@ It may include :
 - a additional breadcrumb 
 - a set of actions
 
-Here is a proposition to normalize the header of all pages in the application.
+Here is a proposition to normalize the header of all pages in the application :
+[[screenshots/header-new.jpg]]
 
-![Proposed header][[screenshots/header-new.jpg]]
-
-To compare, here is the current version :
-
-![Current header][[screenshots/header-current.jpg]]
+To compare, here is the most common used design :
+[[screenshots/header-current.jpg]]
 
 The changes and the their explanation are described in the following sub-sections.
 
