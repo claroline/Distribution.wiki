@@ -103,6 +103,11 @@ It's not really needed and it can make the breadcrumb lighter.
 Common accessibility feature.
 Another solution can be to create a floating button that appear after a certain amount of scroll (regularly seen on the web).
 
+- [ ] conditionally display the change locale link.
+
+It's useful for an anonymous but for a connected user, once he has set it he does not change it regularly.
+So there is no need to always display it on screen.
+
 # Icons
 ## Tools
 ## Resources
