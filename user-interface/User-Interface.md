@@ -64,7 +64,11 @@ It may include :
 
 Here is a proposition to normalize the header of all pages in the application.
 
-![Proposed header](screenshots/header-new.jpg)
+![Proposed header][[screenshots/header-new.jpg]]
+
+To compare, here is the current version :
+
+![Current header][[screenshots/header-current.jpg]]
 
 The changes and the their explanation are described in the following sub-sections.
 
