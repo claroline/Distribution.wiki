@@ -125,8 +125,9 @@ For know tools use the FontAwesome library. Claroline has now lots of tools and 
 
 # Theme
 
-- plugins must have to themes variables and be compiles with the current theme values.
+- plugins must have access to themes variables and be compiles with the current theme values.
 - JS should have access to theme variables and values.
 
 We may need an abstraction layer in our theme system to avoid a too big adherence to LESS and facilitate migration 
-to SASS if we want to.
+to SASS if we want to. 
+An abstraction layer can also solve the JS access problem (by dumping the theme vars in JSON/JS object).
