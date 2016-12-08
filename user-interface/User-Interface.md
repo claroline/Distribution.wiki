@@ -10,6 +10,7 @@
 
 - [ ] display the avatar of the user in the top bar. It's a common feature in applications (Google, GitHub, Sensio, etc.).
 - [ ] do do not display the full name (if we really want it, we might display it in the dropdown like GitHub) : this info is not important and it can break the display if User has a long name.
+- [ ] Adapt menu to look like user menu in : https://almsaeedstudio.com/themes/AdminLTE/index2.html
 
 # User alerts
 
