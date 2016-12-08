@@ -156,3 +156,12 @@ For know tools use the FontAwesome library. Claroline has now lots of tools and 
 We may need an abstraction layer in our theme system to avoid a too big adherence to LESS and facilitate migration 
 to SASS if we want to. 
 An abstraction layer can also solve the JS access problem (by dumping the theme vars in JSON/JS object).
+
+- [ ] allow a user to override the claroline instance theme by an accessible one.
+
+There are accessibility levels that cannot be reached without sacrificing the general aesthetic of the UI.
+For example, some rules require a certain contrast between background and foreground or only authorize a limited set of 
+colors.
+
+Creating a theme with this rules and allowing a user to use it only for him will permit to have the best experience 
+for those who need it without disturbing other users.
