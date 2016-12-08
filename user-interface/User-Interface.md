@@ -2,8 +2,8 @@
 
 # Top bar
 - [ ] do not move the content based on the display of the left/right bars.
-- [ ] add a "no workspace selected" in the menu when on desktop (to explicit the icon)
-- [ ] add an icon to the "administration" link. Maybe we don't need the label ?
+- [ ] **[easy]** add a "no workspace selected" in the menu when on desktop (to explicit the icon)
+- [ ] **[easy]** add an icon to the "administration" link. Maybe we don't need the label ?
 
 ## User menu
 - [ ] display the avatar of the user in the top bar. It's a common feature in applications (Google, GitHub, Sensio, etc.).
@@ -24,11 +24,12 @@ The actual Message sources are :
 - user action feedback
 - [to complete]
 
-Easy improvements:
-- [ ] display the symfony flash bag in the app layout (for now, it's let to the developer). 
+- [ ] **[easy]** display the symfony flash bag in the app layout (for now, it's let to the developer). 
 - [ ] adds some template checks in the symfony flash bag instead of using a custom display ?
 
 # Sidebars
+
+- [ ] animate sidebar with CSS transitions.
 
 For now, the sidebars are fully animated using JS code.
 The animation is very simple so it can be done using only CSS.
@@ -42,6 +43,12 @@ There is a right bar implemented with the same system than the left one. It seem
 Is it planned to use it ? For what ? If no, I think we can remove it and simplify the twig/js code of the left bar.
 
 # Page
+
+- [ ] **[easy]** The page should have a maximum width defined.
+
+For now, the page expands to infinite. This breaks the user experience and the aesthetic for very large screens (eg. 27' screen of an iMac). 
+A maximum value between 1200 / 1300px ensures the display is correct for this users and will be unnoticed by the others.
+
 ## Header
 The page header is the part at the top of each page that contains the title of the current page.
 It may include an additional breadcrumb and a set of actions.
