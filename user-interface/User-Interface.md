@@ -39,8 +39,10 @@ For example, a theme could want to only display the title of the hovered tool in
 ## Left bar
 
 ## Right bar
-There is a right bar implemented with the same system than the left one. It seems to be never used.
-Is it planned to use it ? For what ? If no, I think we can remove it and simplify the twig/js code of the left bar.
+There is a right bar implemented with the same system than the left one. It seems to never be used.
+
+Is it planned to use it ? For what ? 
+If no, I think we can remove it and simplify the twig/js code for the left bar.
 
 # Page
 
