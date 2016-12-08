@@ -141,7 +141,7 @@ So there is no need to always display it on screen.
 
 ## Tools
 
-For know tools use the FontAwesome library. Claroline has now lots of tools and it's no longer sufficient.
+Tools use the FontAwesome library. Claroline has now lots of tools and it's no longer sufficient.
 - The library is not large enough to handle all of our so we reuse some icons for different tools.
 - If an icon does not exist we sacrifice semantics and choose 
 - We use some standard web icons and give them an other meaning (and so we cannot use them in their correct context).
