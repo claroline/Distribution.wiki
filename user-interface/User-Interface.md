@@ -152,6 +152,7 @@ Tools use the FontAwesome library. Claroline has now lots of tools and it's no l
 
 - plugins must have access to themes variables and be compiles with the current theme values.
 - JS should have access to theme variables and values.
+- this may be interresting to be able to choose which variables to expose. We need to differienciate the variables that are required to be able to change the aesthetic of the ui and the ones created for development purposes.
 
 We may need an abstraction layer in our theme system to avoid a too big adherence to LESS and facilitate migration 
 to SASS if we want to. 
