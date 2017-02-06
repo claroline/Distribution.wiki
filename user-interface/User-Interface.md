@@ -161,7 +161,7 @@ An abstraction layer can also solve the JS access problem (by dumping the theme 
 ## Accessibility
 - [ ] add themes with high accessibility level.
 - [ ] permit to change the base font-size (without having to directly manipulate the base theme).
-- [ ] permit to choose the Font and add OpenDislexic in available fonts (http://opendyslexic.org/).
+- [ ] permit to choose the Font and add OpenDyslexic in available fonts (http://opendyslexic.org/).
 - [ ] allow a user to override the claroline instance theme by an accessible one.
 
 There are accessibility levels that cannot be reached without sacrificing the general aesthetic of the UI.
