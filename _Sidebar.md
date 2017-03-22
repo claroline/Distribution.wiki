@@ -1,10 +1,11 @@
 # Summary
 - [Home](Home)
 - Release Notes
- - [16.05](16.05)
- - [16.09](16.09)
- - [17.01](17.01)
+  - [16.05](16.05)
+  - [16.09](16.09)
+  - [17.01](17.01)
+  - [17.06](17.06)
 - Documentation
- - API
- - [User Interface](User-Interface)
+  - API
+  - [User Interface](User-Interface)
 - Projects
