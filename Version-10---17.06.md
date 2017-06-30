@@ -16,6 +16,8 @@ La version 17.06 sera la première à bénéficier d'une offre de [support profe
 
 # Barre d'action sur toutes les Ressources
 
+[[release-notes/screenshots/barre-action.png]]
+
 * Permet d'éditer directement au sein d'une ressources ses droits, status de publication et propriétés
 * Permet de voir le statut de publication
 * Permet de voir le type de droits de la ressource
