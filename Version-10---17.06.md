@@ -105,3 +105,4 @@ Le support de la norme LTI fait son apparition via une interface administration 
 * Bouton pour copier les bons liens dans les pdf, image et vidéo
 * L'export du suivi des espaces d'activités et des ressources en csv est possible
 * La page de statistique de la plateforme ajoute des informations sur l'utilisation des widgets
+* Possibilité de réaliser des actions différées (Cron)
