@@ -15,7 +15,10 @@ La version 17.06 sera la première à bénéficier d'une offre de support profes
 * TODO modification gestion des thèmes
 
 # Barre d'action sur toutes les Ressources
-TODO
+
+* Permet d'éditer directement au sein d'une ressources ses droits, status de publication et propriétés
+* Permet de voir le statut de publication
+* Permet de voir le type de droits de la ressource
 
 # Gestion des organisations
 
